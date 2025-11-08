@@ -1,0 +1,100 @@
+index.html
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitabi Store</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; background-color:#fdf6e3; color:#333; }
+  header { background-color:#ff8c42; padding:20px; text-align:center; color:white; }
+  nav a { margin:0 10px; color:white; text-decoration:none; font-weight:bold; }
+  .container { padding:20px; max-width:1200px; margin:auto; }
+  .book-card { border:1px solid #ccc; padding:15px; margin:10px; display:inline-block; width:200px; vertical-align:top; background:white; border-radius:8px; }
+  .book-card img { width:100%; height:250px; object-fit:cover; border-radius:5px; }
+  .book-card button { background:#ff8c42; color:white; border:none; padding:10px; width:100%; margin-top:10px; cursor:pointer; border-radius:5px; }
+  footer { background:#333; color:white; text-align:center; padding:15px; margin-top:30px; }
+  input, select { padding:5px; margin:5px 0; width:100%; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Kitabi Store</h1>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#books">الكتب</a>
+    <a href="#contact">اتصل بنا</a>
+    <a href="#login">تسجيل دخول</a>
+  </nav>
+</header>
+
+<div class="container" id="home">
+  <h2>الكتب المميزة والجديدة</h2>
+  <div class="book-card">
+    <img src="https://via.placeholder.com/200x250" alt="كتاب 1">
+    <h3>عنوان الكتاب 1</h3>
+    <p>السعر: 50 درهم</p>
+    <button>اشترِ الآن</button>
+  </div>
+  <div class="book-card">
+    <img src="https://via.placeholder.com/200x250" alt="كتاب 2">
+    <h3>عنوان الكتاب 2</h3>
+    <p>السعر: 60 درهم</p>
+    <button>اشترِ الآن</button>
+  </div>
+</div>
+
+<div class="container" id="books">
+  <h2>البحث والتصفية</h2>
+  <input type="text" id="search" placeholder="ابحث عن كتاب...">
+  <select id="filter">
+    <option value="">الكل</option>
+    <option value="novel">روايات</option>
+    <option value="science">علوم</option>
+  </select>
+  <div id="book-list">
+    <!-- هنا يمكن عرض كل الكتب -->
+  </div>
+</div>
+
+<div class="container" id="3d-viewer">
+  <h2>عرض ثلاثي الأبعاد للكتاب</h2>
+  <p>(هنا يمكن إدراج أداة 3D مع Three.js أو أي مكتبة 3D)</p>
+</div>
+
+<div class="container" id="ai-tool">
+  <h2>اقتراحات الكتب بواسطة الذكاء الاصطناعي</h2>
+  <p>(هنا يمكن إدراج AI tool لتقديم اقتراحات)</p>
+</div>
+
+<div class="container" id="login">
+  <h2>تسجيل دخول</h2>
+  <input type="text" placeholder="اسم المستخدم">
+  <input type="password" placeholder="كلمة المرور">
+  <button>تسجيل دخول</button>
+</div>
+
+<div class="container" id="contact">
+  <h2>اتصل بنا</h2>
+  <input type="text" placeholder="الاسم">
+  <input type="email" placeholder="البريد الإلكتروني">
+  <textarea placeholder="رسالتك" style="width:100%;height:100px;"></textarea>
+  <button>أرسل</button>
+</div>
+
+<footer>
+  &copy; 2025 Kitabi Store | سياسة الخصوصية
+</footer>
+
+<script>
+  // مثال بسيط للبحث
+  const searchInput = document.getElementById('search');
+  searchInput.addEventListener('input', function() {
+    console.log('ابحث عن:', this.value);
+    // هنا يمكن إضافة فلترة الكتب حسب البحث
+  });
+</script>
+
+</body>
+</html>
